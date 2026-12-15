@@ -6,6 +6,17 @@ Specificity carries it: not 'my kid hid my shoe' but the kid joining the search 
 """
 import os
 
+# Why this late excuse is built the way it is:
+# - The culprit is a toddler, which buys instant
+#   sympathy before any detail arrives.
+# - She does not just hide the shoe, she joins the
+#   search party, which is the real parental nightmare.
+# - The shoe worn on her hand like a puppet makes
+#   the whole scene visible in a single beat.
+# - Ten minutes of helping quantifies the delay
+#   without ever sounding like an exaggeration.
+# - Deadpan delivery keeps it believable: this is
+#   a report, not a performance.
 LINE = "I'm late because my toddler hid one shoe, then helped me look for it for ten minutes while wearing it on her hand like a puppet."
 # Gate from the competition rules: entry.txt, 1-200 characters, UTF-8.
 GATE = 200
