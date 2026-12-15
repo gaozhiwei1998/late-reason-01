@@ -7,7 +7,7 @@ Specificity carries it: not 'my kid hid my shoe' but the kid joining the search 
 import os
 
 LINE = "I'm late because my toddler hid one shoe, then helped me look for it for ten minutes while wearing it on her hand like a puppet."
-# Gate from the competition rules: entry.txt, 1-200 characters.
+# Gate from the competition rules: entry.txt, 1-200 characters, UTF-8.
 GATE = 200
 
 
